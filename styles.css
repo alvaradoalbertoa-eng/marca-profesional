@@ -688,3 +688,279 @@ nav ul {
         padding: 22px;
     }
 }
+
+
+/* ==========================================
+   VERSION 1.2 - CERTIFICADOS PROFESIONALES
+   ========================================== */
+
+#certificados {
+    scroll-margin-top: 100px;
+}
+
+.certificates-section {
+    background: #F3F4F6;
+    padding: 70px 0;
+}
+
+/* Encabezado */
+
+.certificates-header {
+    background: linear-gradient(
+        125deg,
+        #0D2030,
+        #142B40,
+        #284B65
+    );
+    color: #FFFFFF;
+    padding: 40px;
+    border-radius: 16px;
+    border-top: 3px solid #C5A36B;
+    margin-bottom: 30px;
+}
+
+.certificates-eyebrow {
+    color: #C5A36B;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.certificates-header h2 {
+    color: #FFFFFF;
+    font-size: clamp(26px, 4vw, 36px);
+    margin-bottom: 18px;
+}
+
+.certificates-header p {
+    color: #D4E0EA;
+    line-height: 1.7;
+}
+
+.certificates-header .certificates-eyebrow {
+    color: #C5A36B;
+}
+
+/* Indicadores */
+
+.certificates-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(197,163,107,0.35);
+}
+
+.certificates-stats div {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.certificates-stats strong {
+    color: #C5A36B;
+    font-size: clamp(24px, 4vw, 36px);
+}
+
+.certificates-stats span {
+    color: #D4E0EA;
+    font-size: 13px;
+}
+
+/* Filtros */
+
+.certificate-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+.cert-filter {
+    background: #FFFFFF;
+    color: #142B40;
+    border: 1px solid #DCE1E6;
+    border-radius: 8px;
+    padding: 11px 17px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cert-filter:hover {
+    border-color: #C5A36B;
+}
+
+.cert-filter.active {
+    background: #142B40;
+    color: #FFFFFF;
+    border-color: #142B40;
+}
+
+.cert-filter:focus-visible,
+.certificate-link:focus-visible {
+    outline: 3px solid #C5A36B;
+    outline-offset: 3px;
+}
+
+.certificate-count {
+    font-size: 13px;
+    color: #536273;
+    margin-bottom: 20px;
+}
+
+/* Cuadricula de certificados */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.certificate-card {
+    background: #FFFFFF;
+    border: 1px solid #E1E5EA;
+    border-top: 3px solid #C5A36B;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(20,43,64,0.12);
+}
+
+.certificate-icon {
+    width: 48px;
+    height: 48px;
+    background: #142B40;
+    color: #C5A36B;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.certificate-category {
+    color: #806334;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.certificate-card h3 {
+    color: #142B40;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0 0 10px;
+}
+
+.certificate-institution {
+    color: #536273;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.certificate-year {
+    color: #657382;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.certificate-link {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    background: #142B40;
+    color: #FFFFFF;
+    border-radius: 7px;
+    padding: 11px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+    transition: background 0.2s ease;
+}
+
+.certificate-link:hover {
+    background: #C5A36B;
+    color: #142B40;
+}
+
+/* Proteccion documental */
+
+.certificate-privacy {
+    background: #FFFFFF;
+    border-left: 3px solid #C5A36B;
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-top: 30px;
+}
+
+.certificate-privacy strong {
+    color: #142B40;
+}
+
+.certificate-privacy p {
+    color: #536273;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 8px 0 0;
+}
+
+/* Adaptacion a dispositivos */
+
+@media (max-width: 950px) {
+
+    .certificate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificates-header {
+        padding: 25px;
+    }
+
+    .certificates-stats {
+        gap: 10px;
+    }
+
+    .certificates-stats span {
+        font-size: 11px;
+    }
+
+    .cert-filter {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .certificate-card,
+    .cert-filter,
+    .certificate-link {
+        transition: none;
+    }
+
+    .certificate-card:hover {
+        transform: none;
+    }
+}
