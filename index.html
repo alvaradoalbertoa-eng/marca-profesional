@@ -13,7 +13,29 @@
 
 <header>
     <nav class="container">
-        <a class="logo" href="#inicio">AA</a>
+        
+<a class="brand" href="#inicio"
+   aria-label="Alberto Alvarado - Inicio">
+    <svg class="brand-logo" viewBox="0 0 60 60"
+         aria-hidden="true">
+        <rect x="2" y="2" width="56" height="56"
+              rx="4" fill="none"
+              stroke="currentColor"/>
+
+        <path d="M8 45 L23 12 L38 45
+                 M15 31 H31
+                 M24 45 L39 12 L54 45
+                 M32 31 H47"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"/>
+    </svg>
+    <div class="brand-text">
+        <strong>ALBERTO ALVARADO</strong>
+        <small>MARCA PROFESIONAL</small>
+    </div>
+</a>
+
         <button id="menu-btn" aria-label="Abrir menú"
                 aria-expanded="false" aria-controls="menu">☰</button>
         <ul id="menu">
@@ -30,19 +52,75 @@
 <main>
 
     <section id="inicio" class="hero">
-        <div class="container">
-            <p class="eyebrow">GESTIÓN · ESTRATEGIA · INNOVACIÓN</p>
-            <h1>Alberto Alvarado</h1>
-            <h2>Transformando necesidades en soluciones
-                y oportunidades en resultados.</h2>
-            <p>Profesional en gestión comercial, dirección
-               de operaciones y consultoría tecnológica.</p>
-            <p>Disponible para oportunidades profesionales
-               y consultoría independiente en todo Panamá.</p>
-            <a class="btn" href="#perfiles">Conoce mi perfil</a>
-            <a class="btn btn-outline" href="#contacto">Contáctame</a>
+
+    <div class="container hero-layout">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                GESTIÓN · ESTRATEGIA · INNOVACIÓN
+            </p>
+
+            <h1>Experiencia que transforma.</h1>
+
+            <h2>Alberto Alvarado</h2>
+
+            <p class="professional-title">
+                Profesional en Gestión Comercial,
+                Desarrollo de Negocios y
+                Soluciones Tecnológicas.
+            </p>
+
+            <p class="hero-description">
+                Transformando necesidades en soluciones
+                y oportunidades en resultados.
+            </p>
+
+            <div class="availability">
+                <span class="availability-dot"></span>
+                Disponible para oportunidades profesionales
+                y consultoría independiente en Panamá.
+            </div>
+
+            <div class="hero-actions">
+                <a class="btn" href="#perfiles">
+                    Explorar perfiles
+                </a>
+
+                <a class="btn btn-outline" href="#contacto">
+                    Contáctame
+                </a>
+            </div>
+
         </div>
-    </section>
+
+        <div class="profile-panel">
+
+            <div class="profile-visual">
+
+                <img src="imagenes/perfil.jpg"
+                     alt="Alberto Alvarado"
+                     onerror="this.hidden=true;
+                     this.nextElementSibling.hidden=false">
+
+                <div class="profile-placeholder" hidden>
+                    <span>AA</span>
+                    <small>MARCA PROFESIONAL</small>
+                </div>
+
+            </div>
+
+            <div class="profile-info">
+                <strong>Alberto Alvarado</strong>
+                <span>Gestión · Estrategia · Innovación</span>
+                <small>Panamá</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
     <section class="indicators">
         <div class="container grid">

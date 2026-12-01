@@ -298,3 +298,393 @@ button:focus-visible {
         transition: none !important;
     }
 }
+
+
+/* =====================================
+   VERSION 1.1 - EJECUTIVO TECNOLOGICO
+   ===================================== */
+
+:root {
+    --navy-deep: #0D2030;
+    --navy-medium: #203B51;
+    --gold-light: #DFC18D;
+    --muted: #AABBCB;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Identidad profesional */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 45px;
+    height: 45px;
+    color: var(--gold);
+    flex-shrink: 0;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+.brand-text strong {
+    font-size: 14px;
+    letter-spacing: 1.2px;
+    color: var(--white);
+}
+
+.brand-text small {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+header {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+nav ul {
+    font-size: 14px;
+    gap: 18px;
+}
+
+/* Presentacion principal */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(197,163,107,0.12),
+            transparent 40%
+        ),
+        linear-gradient(
+            125deg,
+            #0D2030,
+            #142B40,
+            #284B65
+        );
+}
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.professional-title {
+    font-size: 21px;
+    color: #E4EBF2;
+    max-width: 650px;
+    line-height: 1.5;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #D4E0EA;
+    margin-top: 25px;
+}
+
+.availability-dot {
+    width: 9px;
+    height: 9px;
+    background: #53C69A;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 10px rgba(83,198,154,0.5);
+}
+
+/* Panel profesional */
+
+.profile-panel {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(197,163,107,0.4);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+    max-width: 380px;
+    width: 100%;
+    margin: auto;
+}
+
+.profile-visual {
+    aspect-ratio: 4 / 5;
+    border-radius: 12px;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #203B51,
+        #0D2030
+    );
+}
+
+.profile-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-placeholder[hidden],
+.profile-visual img[hidden] {
+    display: none;
+}
+
+.profile-placeholder span {
+    color: var(--gold);
+    font-size: 90px;
+    font-weight: 300;
+    letter-spacing: 5px;
+}
+
+.profile-placeholder small {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 18px 5px 5px;
+}
+
+.profile-info strong {
+    font-size: 19px;
+    color: var(--gold);
+}
+
+.profile-info span {
+    font-size: 12px;
+    color: #D4E0EA;
+}
+
+.profile-info small {
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* Indicadores de experiencia */
+
+.indicators {
+    border-top: 1px solid rgba(197,163,107,0.25);
+    border-bottom: 1px solid rgba(197,163,107,0.25);
+}
+
+.indicators article {
+    padding: 15px;
+}
+
+.indicators strong {
+    font-size: 46px;
+    letter-spacing: -1px;
+}
+
+.indicators p {
+    font-size: 14px;
+    color: #D4E0EA;
+}
+
+/* Tarjetas profesionales */
+
+.card {
+    border: 1px solid #E1E5EA;
+    border-top: 3px solid var(--gold);
+    border-radius: 14px;
+    padding: 30px;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(20,43,64,0.12);
+}
+
+.card h3 {
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+.btn {
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.section h2 {
+    color: var(--navy);
+    letter-spacing: -0.6px;
+}
+
+.section h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 12px;
+    border-radius: 3px;
+}
+
+/* Trayectoria profesional */
+
+.timeline article {
+    background: var(--white);
+    border: 1px solid #E1E5EA;
+    border-radius: 12px;
+    padding: 22px 25px;
+    box-shadow: 0 4px 15px rgba(20,43,64,0.04);
+}
+
+.timeline article::before {
+    top: 24px;
+}
+
+.achievement {
+    background: #F0F6F3;
+    border-left: 3px solid #246B50;
+    border-radius: 4px;
+    padding: 12px 15px;
+}
+
+/* Contacto */
+
+.contact {
+    background: linear-gradient(
+        125deg,
+        #0D2030,
+        #203B51
+    );
+}
+
+.contact h2 {
+    color: var(--gold);
+}
+
+.contact h2::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Adaptacion movil */
+
+@media (max-width: 950px) {
+
+    .hero-layout {
+        grid-template-columns: 1.3fr 1fr;
+        gap: 30px;
+    }
+
+    #menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 25px;
+        background: var(--navy);
+        flex-direction: column;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-actions,
+    .availability {
+        justify-content: center;
+    }
+
+    .profile-panel {
+        max-width: 280px;
+    }
+
+    .professional-title {
+        font-size: 18px;
+    }
+
+    .brand-text strong {
+        font-size: 12px;
+    }
+
+    .brand-text small {
+        font-size: 9px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}
