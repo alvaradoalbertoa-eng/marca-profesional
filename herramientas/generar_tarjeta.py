@@ -37,7 +37,7 @@ BLANCO = "#FFFFFF"
 
 FOTOGRAFIA = BASE / "imagenes" / "perfil.jpg"
 
-LOGOTIPO = BASE / "tarjeta" / "logo-aaaa.png"
+LOGOTIPO = BASE / "imagenes" / "logo-aaaa.png"
 
 # =====================================
 # GENERAR CODIGO QR
