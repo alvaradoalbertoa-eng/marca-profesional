@@ -295,3 +295,127 @@ document.addEventListener("DOMContentLoaded", () => {
     mostrarCertificados();
 
 });
+
+
+// ========================================
+// V1.4 - Navegación interactiva
+// ========================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const ids = [
+        "perfiles",
+        "experiencia",
+        "formacion",
+        "certificados",
+        "proyectos",
+        "contacto"
+    ];
+
+    const secciones = ids
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+    const menu = document.querySelectorAll(
+        'header nav ul a[href^="#"]'
+    );
+
+    let seccionActiva = null;
+
+    function cerrarSecciones() {
+        secciones.forEach(seccion => {
+            seccion.hidden = true;
+        });
+
+        seccionActiva = null;
+    }
+
+    function actualizarMenu(id) {
+        menu.forEach(enlace => {
+            const activo =
+                enlace.getAttribute("href") === "#" + id;
+
+            enlace.classList.toggle(
+                "menu-activo", activo
+            );
+
+            if (activo) {
+                enlace.setAttribute(
+                    "aria-current", "location"
+                );
+            } else {
+                enlace.removeAttribute("aria-current");
+            }
+        });
+    }
+
+    function mostrarSeccion(id, alternar = true) {
+
+        const estabaAbierta = seccionActiva === id;
+
+        cerrarSecciones();
+
+        if (id === "inicio" ||
+            (alternar && estabaAbierta)) {
+
+            actualizarMenu("inicio");
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+            return;
+        }
+
+        const seccion = document.getElementById(id);
+
+        if (seccion && ids.includes(id)) {
+
+            seccion.hidden = false;
+            seccionActiva = id;
+
+            actualizarMenu(id);
+
+            seccion.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+    }
+
+    // Estado inicial
+    cerrarSecciones();
+    actualizarMenu("inicio");
+
+    // Control de enlaces internos
+    document.querySelectorAll('a[href^="#"]')
+        .forEach(enlace => {
+
+            const id = enlace
+                .getAttribute("href")
+                .substring(1);
+
+            if (id === "inicio" || ids.includes(id)) {
+
+                enlace.addEventListener("click", evento => {
+
+                    evento.preventDefault();
+
+                    const desdeMenu = enlace.closest(
+                        "header nav ul"
+                    ) !== null;
+
+                    mostrarSeccion(id, desdeMenu);
+                });
+            }
+        });
+
+    // Permitir acceso directo mediante URL
+    const destino = window.location.hash.substring(1);
+
+    if (ids.includes(destino)) {
+        mostrarSeccion(destino, false);
+    }
+
+});

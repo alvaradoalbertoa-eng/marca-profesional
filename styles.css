@@ -968,3 +968,22 @@ nav ul {
         transform: none;
     }
 }
+
+/* ========================================
+   V1.4 - Navegación interactiva
+   ======================================== */
+
+/* Ocultar las secciones cerradas */
+section[hidden] {
+    display: none !important;
+}
+
+/* Resaltar la opción activa del menú */
+header nav ul a.menu-activo {
+    color: #C5A36B;
+}
+
+/* Desplazamiento hacia la sección */
+section[id] {
+    scroll-margin-top: 90px;
+}
