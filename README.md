@@ -107,3 +107,37 @@ Se mantienen las funcionalidades de la versión 1.3:
 ### Estado
 
 Desarrollo y pruebas locales completados.
+
+
+## Versión 1.4 - Navegación interactiva
+
+Fecha: 2 de diciembre de 2026
+
+### Mejoras implementadas
+
+- Navegación interactiva mediante el menú principal.
+- Apertura y cierre dinámico de secciones.
+- Visualización de una sola sección complementaria.
+- Presentación profesional e indicadores permanentes.
+- Identificación visual de la opción activa.
+- Desplazamiento suave hacia las secciones.
+- Integración de los botones de navegación.
+- Control de caché mediante versiones de CSS y JavaScript.
+- Compatibilidad con dispositivos móviles.
+
+### Archivos modificados
+
+- index.html
+- styles.css
+- script.js
+- README.md
+
+### Compatibilidad
+
+Se conserva el diseño original de la versión 1.3.1
+y todas las funcionalidades anteriores.
+
+### Evaluación funcional
+
+15 de 15 pruebas satisfactorias.
+Desarrollo y pruebas locales completados.
