@@ -73,3 +73,37 @@ Instalar las dependencias:
 Ejecutar el generador:
 
     py herramientas/generar_tarjeta.py
+
+
+## Versión 1.3.1 - Actualización profesional
+
+Fecha: 2 de diciembre de 2026
+
+### Mejoras implementadas
+
+- Integración del logotipo corporativo AAAA
+  en el encabezado principal.
+- Actualización del nombre profesional.
+- Optimización visual del encabezado.
+- Actualización de la presentación profesional.
+- Actualización de la trayectoria laboral.
+- Actualización de los servicios profesionales.
+- Actualización de los proyectos tecnológicos.
+- Validación del diseño en dispositivos móviles.
+- Pruebas generales de funcionamiento.
+
+### Compatibilidad
+
+Se mantienen las funcionalidades de la versión 1.3:
+
+- Tarjeta profesional digital.
+- Código QR.
+- Contacto digital vCard.
+- Tarjetas descargables en PNG y PDF.
+- Currículums especializados.
+- Certificaciones profesionales.
+- Enlaces de contacto y proyectos.
+
+### Estado
+
+Desarrollo y pruebas locales completados.

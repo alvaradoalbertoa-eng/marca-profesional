@@ -325,10 +325,14 @@ body {
 }
 
 .brand-logo {
-    width: 45px;
-    height: 45px;
-    color: var(--gold);
+    display: block;
+    width: 100px;
+    height: 48px;
+    object-fit: contain;
     flex-shrink: 0;
+    background: transparent;
+    border: none;
+    padding: 0;
 }
 
 .brand-text {
