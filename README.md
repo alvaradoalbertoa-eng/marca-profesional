@@ -35,3 +35,41 @@ Alberto Alvarado
 Versión 1.0 - Desarrollo inicial.
 
 
+
+## Versión 1.3 - Identidad corporativa AAAA
+
+Fecha: 1 de diciembre de 2026
+
+### Nuevas funcionalidades
+
+- Identidad corporativa AAAA.
+- Logotipo profesional con fondo transparente.
+- Tarjeta profesional horizontal de 1080 x 600 px.
+- Tarjeta vertical de 1080 x 1920 px.
+- Tarjeta PDF para impresión de 90 x 50 mm.
+- Código QR en formatos PNG y SVG.
+- Contacto digital vCard 3.0.
+- Tarjeta web interactiva y adaptable a móviles.
+- Integración con WhatsApp, llamadas y correo.
+- Automatización de recursos mediante Python.
+
+### Tecnologías utilizadas
+
+- Python
+- Pillow
+- ReportLab
+- QRCode
+- HTML5
+- CSS3
+- Git
+- GitHub Pages
+
+### Generación de recursos
+
+Instalar las dependencias:
+
+    py -m pip install "qrcode[pil]" pillow reportlab
+
+Ejecutar el generador:
+
+    py herramientas/generar_tarjeta.py

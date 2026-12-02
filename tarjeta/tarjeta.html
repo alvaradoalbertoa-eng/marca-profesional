@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Tarjeta profesional digital de Alberto Alvarado">
+
+    <meta name="theme-color" content="#142B40">
+
+    <title>AAAA | Tarjeta Profesional</title>
+
+    <style>
+
+        :root {
+            --azul: #142B40;
+            --dorado: #C5A36B;
+            --blanco: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            min-height: 100vh;
+            background: #0C1C2B;
+            color: var(--blanco);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .tarjeta {
+            width: 100%;
+            max-width: 460px;
+            background: var(--azul);
+            border: 1px solid var(--dorado);
+            border-radius: 20px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: 0 15px 40px #00000040;
+        }
+
+        .logo {
+            width: 180px;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 24px;
+        }
+
+        .fotografia {
+            display: block;
+            width: 220px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            image-rendering: auto;
+            border: 2px solid var(--dorado);
+            border-radius: 14px;
+            margin: 0 auto 24px;
+        }
+        h1 {
+            font-size: 25px;
+            margin: 0 0 12px;
+        }
+
+        .identidad {
+            color: var(--dorado);
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            line-height: 1.6;
+        }
+
+        .separador {
+            border: 0;
+            border-top: 1px solid var(--dorado);
+            margin: 24px 0;
+        }
+
+        .perfil {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .ubicacion {
+            color: var(--dorado);
+            font-size: 14px;
+        }
+
+        .acciones {
+            display: grid;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .boton {
+            display: block;
+            padding: 15px 10px;
+            border: 1px solid var(--dorado);
+            border-radius: 9px;
+            color: var(--blanco);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            transition: background 0.2s,
+                        color 0.2s;
+        }
+
+        .boton:hover {
+            background: var(--dorado);
+            color: var(--azul);
+        }
+
+        .boton:focus-visible {
+            outline: 3px solid var(--blanco);
+            outline-offset: 3px;
+        }
+
+        .principal {
+            background: var(--dorado);
+            color: var(--azul);
+        }
+
+        .principal:hover {
+            background: #E0C48F;
+        }
+
+        .eslogan {
+            color: var(--dorado);
+            font-size: 13px;
+            font-style: italic;
+            line-height: 1.7;
+        }
+
+        footer {
+            font-size: 11px;
+            color: #B5C2CE;
+            margin-top: 24px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .boton {
+                transition: none;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <main class="tarjeta">
+
+        <img
+            src="../imagenes/logo-aaaa.png"
+            class="logo"
+            alt="Logotipo AAAA">
+
+        <img
+            src="../imagenes/perfil.jpg"
+            class="fotografia"
+            alt="Fotografía profesional de Alberto Alvarado">
+
+        <h1>ALBERTO A. ALVARADO A.</h1>
+
+        <p class="identidad">
+            GESTIÓN · ESTRATEGIA · INNOVACIÓN
+        </p>
+
+        <hr class="separador">
+
+        <p class="perfil">
+            Gestión Comercial, Desarrollo de Negocios
+            y Soluciones Tecnológicas.
+        </p>
+
+        <p class="ubicacion">
+            Aguadulce, Coclé, Panamá
+        </p>
+
+        <nav class="acciones"
+             aria-label="Opciones de contacto">
+
+            <a class="boton principal"
+               href="../index.html">
+                Visitar portafolio profesional
+            </a>
+
+            <a class="boton"
+               href="contacto.vcf"
+               download>
+                Guardar contacto
+            </a>
+
+            <a class="boton"
+               href="https://wa.me/50760708150"
+               target="_blank"
+               rel="noopener noreferrer">
+                Enviar WhatsApp
+            </a>
+
+            <a class="boton"
+               href="tel:+50760708150">
+                Llamar
+            </a>
+
+            <a class="boton"
+               href="mailto:alvaradoalbertoa@gmail.com">
+                Enviar correo
+            </a>
+
+            <a class="boton"
+               href="tarjeta-profesional.png"
+               download>
+                Descargar tarjeta profesional
+            </a>
+
+        </nav>
+
+        <hr class="separador">
+
+        <p class="eslogan">
+            Transformando necesidades en soluciones
+            y oportunidades en resultados.
+        </p>
+
+        <footer>
+            AAAA | Marca Profesional
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
