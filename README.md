@@ -141,3 +141,27 @@ y todas las funcionalidades anteriores.
 
 15 de 15 pruebas satisfactorias.
 Desarrollo y pruebas locales completados.
+
+## Versión 1.4.1 - Actualización documental
+
+Fecha: 4 de diciembre de 2026
+
+### Mejoras implementadas
+
+- Actualización del perfil profesional comercial.
+- Actualización del perfil profesional gerencial.
+- Actualización del perfil de consultoría tecnológica.
+- Reemplazo de los documentos PDF especializados.
+- Conservación de la identidad corporativa AAAA.
+- Conservación de la navegación interactiva V1.4.
+
+### Archivos actualizados
+
+- documentos/CV_Alberto_Comercial.pdf
+- documentos/CV_Alberto_Gerencial.pdf
+- documentos/CV_Alberto_Tecnologico.pdf
+- README.md
+
+### Compatibilidad
+
+Se mantienen todas las funcionalidades de la V1.4.
